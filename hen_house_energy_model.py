@@ -5,15 +5,7 @@ floor system) of the same 12 m x 100 m x 3 m closed house under two climate
 scenarios (central Saudi Arabia; Germany) over the 560-day (80-week)
 production cycle, and produces every quantitative table of the manuscript:
 
-  - stage-representative days                         (Table 3)
-  - cycle energy, cost, and Scope 2 emissions         (Table 4)
-  - harmonized-capacity run (10,800 hens both houses) (Table 5)
-  - sensitivities: insulation, winter minimum
-    ventilation, gas heating with heat recovery,
-    photovoltaic self-consumption, 2027 tariff,
-    placement date                                    (Table 7)
-  - connected-load checks and standby-generator
-    sizing                                            (Table 2 / Sec. 2.6)
+ 
 
 Method summary
   * Quasi-steady sensible heat balance per day (Eq. 1): conduction (Eq. 2) +
